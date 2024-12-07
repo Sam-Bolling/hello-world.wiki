@@ -8,3 +8,5 @@ Here is my text.
 #### Heading 4
 ##### Heading 5
 Welcome to the hello-world wiki!
+
+[bolling.samuel@gmail.com](mailto:bolling.samuel@gmail.com)
