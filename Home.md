@@ -10,3 +10,7 @@ Here is my text.
 Welcome to the hello-world wiki!
 
 [bolling.samuel@gmail.com](mailto:bolling.samuel@gmail.com)
+
+# Table of Contents
+1. [My Topic Title](#My-Topic_Title)
+2. [My topic subtitle](#my-topic-subtitle)
